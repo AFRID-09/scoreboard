@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #222;
+    color: #fff;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+#inputForm {
+    margin: auto;
+    width: 300px;
+    padding: 20px;
+    background: #333;
+    border-radius: 10px;
+}
+
+#scoreboard {
+    margin-top: 20px;
+    padding: 20px;
+    background: #444;
+    border-radius: 10px;
+}
